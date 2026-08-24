@@ -1,0 +1,20 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+
+# Secrets
+.env
+
+# Local databases (regenerated)
+*.db
+data/investment_assistant.db
+
+# Logs
+*.log
+
+# Generated reports (regenerated per run)
+reports/
